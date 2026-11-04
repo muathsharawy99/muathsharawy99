@@ -22,6 +22,7 @@
 - 🌱 Currently mastering **advanced Flutter animations**
 - 📄 Know about my experiences **[My Resume](https://drive.google.com/file/d/1rvKgHl2vv3PCorOL2M7n7633T5Dx_xqT/view?usp=sharing)**
 - ⚡ Fun fact: **Impossible is just a word**
+- 📝 Also written as **Moaz Sharawy**, **Moaaz Sharawy**, **Muaz Sharawy**, **Moath Sharawy**, **معاذ الشعراوى**
 
 
 
