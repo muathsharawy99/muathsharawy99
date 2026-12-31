@@ -16,7 +16,7 @@
   </a>
 </p>
 
-- 💼 Flutter Developer at **[Al Almiya Alhura](https://www.linkedin.com/company/alalmiyaalhura/)**
+- 💼 Flutter Developer at **[Al Almiya Alhura](https://www.linkedin.com/company/alamiyaalhura/)**
 - ⚡ You can reach my **[Portfolio](https://muathsharawy.web.app)**
 - 💡 Aspiring **Senior Flutter Developer** | Focused on Growth, Mastery & Impact
 - 🌱 Currently mastering **advanced Flutter animations**
